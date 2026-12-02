@@ -35,3 +35,8 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### Logs / local ###
+*.log
+hs_err_pid*
+.idea/
